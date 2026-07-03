@@ -1,0 +1,21 @@
+AI & EMPLOYMENT TRENDS REPORT
+===================================
+
+Data Range: 2020 - 2025
+
+Job Change by Sector:
+  Retail (High AI risk): declined 24.4%
+  Finance (High AI risk): declined 17.9%
+  Manufacturing (Medium AI risk): declined 15.6%
+  Transportation (High AI risk): declined 13.2%
+  Education (Low AI risk): grew 7.4%
+  Healthcare (Low AI risk): grew 19.7%
+
+Average Change by AI Exposure Risk:
+  High risk sectors: -18.5% average change
+  Medium risk sectors: -15.6% average change
+  Low risk sectors: +13.5% average change
+
+Key Insights:
+  Most Declined Sector: Retail (-24.4%)
+  Most Grown Sector: Healthcare (+19.7%)
