@@ -1,4 +1,4 @@
-# AI & Employment Trends Dashboard
+# AI Employment Impact Analysis
 
 A Python data analysis tool that examines how AI exposure risk correlates with job trends across different sectors from 2020 to 2025. Built to support policy research on automation's impact on the workforce, inspired by research I conducted during my City of Fremont City Council internship.
 
